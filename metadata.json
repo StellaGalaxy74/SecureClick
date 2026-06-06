@@ -1,0 +1,6 @@
+{
+  "name": "SecureClick: Phishing Prevention Training",
+  "description": "Interactive cybersecurity presentation module on recognizing and preventing phishing attacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
